@@ -1,0 +1,691 @@
+الحمد لله 
+اشتغل ترجمة بمكتبة وليس نموذج مع الحفاظ ع الصور الداحلية
+
+
+
+
+
+
+
+https://github.com/berfinncicek/Pdf-Translator/tree/main
+
+https://github.com/berfinncicek/Pdf-Translator/tree/main
+
+
+
+
+
+
+python -m venv venv
+venv\Scripts\activate
+venv\Scripts\activate
+
+
+
+
+pip install arabic-reshaper python-bidi
+pip install pymupdf googletrans==4.0.0-rc1 reportlab
+
+
+
+
+
+
+
+
+
+
+python main.py
+
+
+(venv) C:\Users\Aytto\Desktop\o>pip list
+Package            Version
+------------------ ---------
+arabic-reshaper    3.0.0
+certifi            2026.2.25
+chardet            3.0.4
+charset-normalizer 3.4.5
+googletrans        4.0.0rc1
+h11                0.9.0
+h2                 3.2.0
+hpack              3.0.0
+hstspreload        2025.1.1
+httpcore           0.9.1
+httpx              0.13.3
+hyperframe         5.2.0
+idna               2.10
+pillow             12.1.1
+pip                24.0
+PyMuPDF            1.27.2
+python-bidi        0.6.7
+reportlab          4.4.10
+rfc3986            1.5.0
+setuptools         79.0.1
+sniffio            1.3.1
+
+[notice] A new release of pip is available: 24.0 -> 26.0.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
+
+(venv) C:\Users\Aytto\Desktop\o>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Microsoft Windows [Version 10.0.26200.7922]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Aytto>cd C:\Users\Aytto\Desktop\o
+
+C:\Users\Aytto\Desktop\o>python -m venv venv
+
+C:\Users\Aytto\Desktop\o>venv\Scripts\activate
+
+(venv) C:\Users\Aytto\Desktop\o>git clone https://github.com/berfinncicek/Pdf-Translator.git
+Cloning into 'Pdf-Translator'...
+remote: Enumerating objects: 14, done.
+remote: Counting objects: 100% (14/14), done.
+remote: Compressing objects: 100% (12/12), done.
+remote: Total 14 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+Receiving objects: 100% (14/14), 8.79 MiB | 3.40 MiB/s, done.
+Resolving deltas: 100% (1/1), done.
+
+(venv) C:\Users\Aytto\Desktop\o>cd Pdf-Translator
+
+(venv) C:\Users\Aytto\Desktop\o\Pdf-Translator>pip install pymupdf googletrans==4.0.0-rc1 reportlab
+Collecting pymupdf
+  Using cached pymupdf-1.27.2-cp310-abi3-win_amd64.whl.metadata (3.4 kB)
+Collecting googletrans==4.0.0-rc1
+  Downloading googletrans-4.0.0rc1.tar.gz (20 kB)
+  Installing build dependencies ... done
+  Getting requirements to build wheel ... done
+  Preparing metadata (pyproject.toml) ... done
+Collecting reportlab
+  Downloading reportlab-4.4.10-py3-none-any.whl.metadata (1.7 kB)
+Collecting httpx==0.13.3 (from googletrans==4.0.0-rc1)
+  Downloading httpx-0.13.3-py3-none-any.whl.metadata (25 kB)
+Collecting certifi (from httpx==0.13.3->googletrans==4.0.0-rc1)
+  Using cached certifi-2026.2.25-py3-none-any.whl.metadata (2.5 kB)
+Collecting hstspreload (from httpx==0.13.3->googletrans==4.0.0-rc1)
+  Downloading hstspreload-2025.1.1-py3-none-any.whl.metadata (2.1 kB)
+Collecting sniffio (from httpx==0.13.3->googletrans==4.0.0-rc1)
+  Using cached sniffio-1.3.1-py3-none-any.whl.metadata (3.9 kB)
+Collecting chardet==3.* (from httpx==0.13.3->googletrans==4.0.0-rc1)
+  Downloading chardet-3.0.4-py2.py3-none-any.whl.metadata (3.2 kB)
+Collecting idna==2.* (from httpx==0.13.3->googletrans==4.0.0-rc1)
+  Downloading idna-2.10-py2.py3-none-any.whl.metadata (9.1 kB)
+Collecting rfc3986<2,>=1.3 (from httpx==0.13.3->googletrans==4.0.0-rc1)
+  Downloading rfc3986-1.5.0-py2.py3-none-any.whl.metadata (6.5 kB)
+Collecting httpcore==0.9.* (from httpx==0.13.3->googletrans==4.0.0-rc1)
+  Downloading httpcore-0.9.1-py3-none-any.whl.metadata (4.6 kB)
+Collecting h11<0.10,>=0.8 (from httpcore==0.9.*->httpx==0.13.3->googletrans==4.0.0-rc1)
+  Downloading h11-0.9.0-py2.py3-none-any.whl.metadata (8.1 kB)
+Collecting h2==3.* (from httpcore==0.9.*->httpx==0.13.3->googletrans==4.0.0-rc1)
+  Downloading h2-3.2.0-py2.py3-none-any.whl.metadata (32 kB)
+Collecting hyperframe<6,>=5.2.0 (from h2==3.*->httpcore==0.9.*->httpx==0.13.3->googletrans==4.0.0-rc1)
+  Downloading hyperframe-5.2.0-py2.py3-none-any.whl.metadata (7.2 kB)
+Collecting hpack<4,>=3.0 (from h2==3.*->httpcore==0.9.*->httpx==0.13.3->googletrans==4.0.0-rc1)
+  Downloading hpack-3.0.0-py2.py3-none-any.whl.metadata (7.0 kB)
+Collecting pillow>=9.0.0 (from reportlab)
+  Using cached pillow-12.1.1-cp311-cp311-win_amd64.whl.metadata (9.0 kB)
+Collecting charset-normalizer (from reportlab)
+  Using cached charset_normalizer-3.4.5-cp311-cp311-win_amd64.whl.metadata (39 kB)
+Downloading httpx-0.13.3-py3-none-any.whl (55 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 55.1/55.1 kB 1.4 MB/s eta 0:00:00
+Downloading chardet-3.0.4-py2.py3-none-any.whl (133 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 133.4/133.4 kB 2.0 MB/s eta 0:00:00
+Downloading httpcore-0.9.1-py3-none-any.whl (42 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 42.6/42.6 kB 2.2 MB/s eta 0:00:00
+Downloading idna-2.10-py2.py3-none-any.whl (58 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58.8/58.8 kB 3.2 MB/s eta 0:00:00
+Using cached sniffio-1.3.1-py3-none-any.whl (10 kB)
+Downloading h2-3.2.0-py2.py3-none-any.whl (65 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 65.0/65.0 kB 3.4 MB/s eta 0:00:00
+Using cached pymupdf-1.27.2-cp310-abi3-win_amd64.whl (19.2 MB)
+Downloading reportlab-4.4.10-py3-none-any.whl (2.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 3.8 MB/s eta 0:00:00
+Using cached pillow-12.1.1-cp311-cp311-win_amd64.whl (7.0 MB)
+Using cached charset_normalizer-3.4.5-cp311-cp311-win_amd64.whl (142 kB)
+Downloading rfc3986-1.5.0-py2.py3-none-any.whl (31 kB)
+Using cached certifi-2026.2.25-py3-none-any.whl (153 kB)
+Downloading hstspreload-2025.1.1-py3-none-any.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 3.8 MB/s eta 0:00:00
+Downloading h11-0.9.0-py2.py3-none-any.whl (53 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 53.6/53.6 kB 2.7 MB/s eta 0:00:00
+Downloading hpack-3.0.0-py2.py3-none-any.whl (38 kB)
+Downloading hyperframe-5.2.0-py2.py3-none-any.whl (12 kB)
+Building wheels for collected packages: googletrans
+  Building wheel for googletrans (pyproject.toml) ... done
+  Created wheel for googletrans: filename=googletrans-4.0.0rc1-py3-none-any.whl size=17517 sha256=e5248a28842ad93a13b255864484cb5a38c2917908f57e79489e9870578ae7df
+  Stored in directory: c:\users\aytto\appdata\local\pip\cache\wheels\39\17\6f\66a045ea3d168826074691b4b787b8f324d3f646d755443fda
+Successfully built googletrans
+Installing collected packages: rfc3986, hyperframe, hpack, h11, chardet, sniffio, pymupdf, pillow, idna, hstspreload, h2, charset-normalizer, certifi, reportlab, httpcore, httpx, googletrans
+Successfully installed certifi-2026.2.25 chardet-3.0.4 charset-normalizer-3.4.5 googletrans-4.0.0rc1 h11-0.9.0 h2-3.2.0 hpack-3.0.0 hstspreload-2025.1.1 httpcore-0.9.1 httpx-0.13.3 hyperframe-5.2.0 idna-2.10 pillow-12.1.1 pymupdf-1.27.2 reportlab-4.4.10 rfc3986-1.5.0 sniffio-1.3.1
+
+[notice] A new release of pip is available: 24.0 -> 26.0.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
+
+(venv) C:\Users\Aytto\Desktop\o\Pdf-Translator>python main.py
+Traceback (most recent call last):
+  File "C:\Users\Aytto\Desktop\o\Pdf-Translator\main.py", line 79, in <module>
+    translate_pdf("Ramanujan.pdf", "Ramanujan_translated.pdf")
+  File "C:\Users\Aytto\Desktop\o\Pdf-Translator\main.py", line 10, in translate_pdf
+    doc = fitz.open(input_pdf)
+          ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Aytto\Desktop\o\venv\Lib\site-packages\pymupdf\__init__.py", line 2987, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'Ramanujan.pdf'
+
+(venv) C:\Users\Aytto\Desktop\o\Pdf-Translator>python main.py
+ceviri yapiliyor..
+Translated PDF saved as Ramanujan_translated.pdf
+
+(venv) C:\Users\Aytto\Desktop\o\Pdf-Translator>python main.py
+ceviri yapiliyor..
+Translated PDF saved as Ramanujan_translated.pdf
+
+(venv) C:\Users\Aytto\Desktop\o\Pdf-Translator>python main.py
+ceviri yapiliyor..
+Traceback (most recent call last):
+  File "C:\Users\Aytto\Desktop\o\venv\Lib\site-packages\reportlab\pdfbase\pdfmetrics.py", line 698, in getFont
+    return _fonts[fontName]
+           ~~~~~~^^^^^^^^^^
+KeyError: 'arial.ttf'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Aytto\Desktop\o\Pdf-Translator\main.py", line 79, in <module>
+    translate_pdf("Ramanujan.pdf", "Ramanujan_translated.pdf")
+  File "C:\Users\Aytto\Desktop\o\Pdf-Translator\main.py", line 63, in translate_pdf
+    while c.stringWidth(translated_text, "arial.ttf", font_size) > w and font_size > 7:
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Aytto\Desktop\o\venv\Lib\site-packages\reportlab\pdfgen\canvas.py", line 1752, in stringWidth
+    return pdfmetrics.stringWidth(text, fontName or self._fontname,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Aytto\Desktop\o\venv\Lib\site-packages\reportlab\pdfbase\pdfmetrics.py", line 734, in stringWidth
+    return getFont(fontName).stringWidth(text, fontSize, encoding=encoding)
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Aytto\Desktop\o\venv\Lib\site-packages\reportlab\pdfbase\pdfmetrics.py", line 700, in getFont
+    return findFontAndRegister(fontName)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Aytto\Desktop\o\venv\Lib\site-packages\reportlab\pdfbase\pdfmetrics.py", line 682, in findFontAndRegister
+    face = getTypeFace(fontName)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Aytto\Desktop\o\venv\Lib\site-packages\reportlab\pdfbase\pdfmetrics.py", line 639, in getTypeFace
+    return _typefaces[faceName]
+           ~~~~~~~~~~^^^^^^^^^^
+KeyError: 'arial.ttf'
+
+(venv) C:\Users\Aytto\Desktop\o\Pdf-Translator>pip install arabic-reshaper python-bidi
+Collecting arabic-reshaper
+  Using cached arabic_reshaper-3.0.0-py3-none-any.whl.metadata (12 kB)
+Collecting python-bidi
+  Using cached python_bidi-0.6.7-cp311-cp311-win_amd64.whl.metadata (5.0 kB)
+Using cached arabic_reshaper-3.0.0-py3-none-any.whl (20 kB)
+Using cached python_bidi-0.6.7-cp311-cp311-win_amd64.whl (161 kB)
+Installing collected packages: python-bidi, arabic-reshaper
+Successfully installed arabic-reshaper-3.0.0 python-bidi-0.6.7
+
+[notice] A new release of pip is available: 24.0 -> 26.0.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
+
+(venv) C:\Users\Aytto\Desktop\o\Pdf-Translator>python main.py
+Font loaded successfully from arial.ttf
+ceviri yapiliyor..
+Translated PDF saved as Ramanujan_translated.pdf
+
+(venv) C:\Users\Aytto\Desktop\o\Pdf-Translator>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+https://chat.z.ai/c/9e2d3fd3-80e0-4333-8e5a-10bf4484d3da
+
+
+
+
+
+
+
+
+
+
+GLM-5
+
+Share Session
+
+ https://github.com/berfinncicek/Pdf-Translator/tree/main
+
+
+
+(venv) C:\Users\Aytto\Desktop\o\Pdf-Translator>python main.py
+Traceback (most recent call last):
+  File "C:\Users\Aytto\Desktop\o\Pdf-Translator\main.py", line 79, in <module>
+    translate_pdf("Ramanujan.pdf", "Ramanujan_translated.pdf")
+  File "C:\Users\Aytto\Desktop\o\Pdf-Translator\main.py", line 10, in translate_pdf
+    doc = fitz.open(input_pdf)
+          ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Aytto\Desktop\o\venv\Lib\site-packages\pymupdf\__init__.py", line 2987, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'Ramanujan.pdf'
+
+(venv) C:\Users\Aytto\Desktop\o\Pdf-Translator>
+The error pymupdf.FileNotFoundError: no such file: 'Ramanujan.pdf' means the script cannot find the PDF file you are trying to translate. This happens because the file is not located in the same folder as your Python script, or the filename is slightly different.
+
+Here is how to fix it:
+
+Solution 1: Move the PDF File (Easiest)
+You need to place Ramanujan.pdf in the exact same folder where main.py is located.
+
+Look at your file path: C:\Users\Aytto\Desktop\o\Pdf-Translator\
+Move your Ramanujan.pdf file into that Pdf-Translator folder.
+Run the command again:
+bash
+
+python main.py
+Solution 2: Use the Full Path
+If your PDF is located somewhere else (e.g., in your Downloads folder), you should provide the full file path in the code.
+
+Open main.py in your text editor (like VS Code or Notepad).
+Find line 79 (at the bottom of the script):
+python
+
+translate_pdf("Ramanujan.pdf", "Ramanujan_translated.pdf")
+Change it to include the full path to your file. Note: You must use r before the path or double backslashes \ on Windows:
+python
+
+# Example using raw string (recommended)
+translate_pdf(r"C:\Users\Aytto\Downloads\Ramanujan.pdf", "Ramanujan_translated.pdf")
+(Make sure the path matches where your actual file is).
+Solution 3: Check for Hidden Extensions
+Sometimes Windows hides the file extension. Your file might actually be named Ramanujan.pdf.pdf.
+
+Open the folder containing your PDF.
+Right-click the file and select Properties.
+Check the full filename. If it says Ramanujan.pdf.pdf, rename it to just Ramanujan.pdf or update your code to match the full name.
+  تغيير الحط
+
+
+import fitz
+from googletrans import Translator
+from reportlab.pdfgen import canvas
+from reportlab.lib.pagesizes import letter
+from reportlab.lib.utils import simpleSplit
+import os
+
+def translate_pdf(input_pdf, output_pdf):
+
+    doc = fitz.open(input_pdf)
+    translator = Translator()
+
+    c = canvas.Canvas(output_pdf, pagesize=letter)
+    print("ceviri yapiliyor..")
+    for page_num in range(len(doc)):
+        page = doc.load_page(page_num)
+        text_blocks = page.get_text("blocks")
+        images = page.get_images(full=True)
+        #print(f"Images on page {page_num}: {images}")  
+        
+        
+        page_width = page.rect.width
+        page_height = page.rect.height
+        c.setPageSize((page_width, page_height))
+        
+        
+        for img_index, img in enumerate(images):
+            if len(img) > 3:
+                xref = img[0]
+                img_info = doc.extract_image(xref)
+                image_bytes = img_info.get("image")
+                if image_bytes:
+                    image_filename = f"temp_img_{page_num}_{img_index}.png"
+                    with open(image_filename, "wb") as f:
+                        f.write(image_bytes)
+                    
+                   
+                    rects = page.get_image_rects(xref)
+                    if rects:
+                        rect = rects[0]
+                        x, y, w, h = rect.x0, rect.y0, rect.width, rect.height
+                       # print(f"Image rect: x={x}, y={y}, w={w}, h={h}")
+                    else:
+                        x, y, w, h = 0, 0, 100, 100  
+                        #print("Using default image coordinates")
+                    
+                    c.drawImage(image_filename, x, page_height - y - h, w, h, preserveAspectRatio=True, anchor='nw')
+                    os.remove(image_filename)
+        
+        
+        for block in text_blocks:
+            x, y, w, h, text, *_ = block
+            try:
+                translation_result = translator.translate(text, dest='ar')
+                #print(f"Original: {text} | Translated: {translation_result}")
+                translated_text = translation_result.text if translation_result else text
+            except Exception as e:
+                #print(f"Translation error: {e}")
+                translated_text = text
+            
+            
+            font_size = 7.50
+            while c.stringWidth(translated_text, "arial.ttf", font_size) > w and font_size > 7:
+                font_size -= 1
+            
+            c.setFont("Helvetica", font_size)
+            
+            
+            text_lines = simpleSplit(translated_text, "arial.ttf", font_size, w)
+            for i, line in enumerate(text_lines):
+                c.drawString(x, page_height - y - (i * font_size * 1.2), line)
+
+       
+        c.showPage()
+       
+    c.save()
+    print(f"Translated PDF saved as {output_pdf}")
+
+translate_pdf("Ramanujan.pdf", "Ramanujan_translated.pdf")
+
+
+
+
+
+(venv) C:\Users\Aytto\Desktop\o\Pdf-Translator>python main.py
+ceviri yapiliyor..
+Traceback (most recent call last):
+  File "C:\Users\Aytto\Desktop\o\venv\Lib\site-packages\reportlab\pdfbase\pdfmetrics.py", line 698, in getFont
+    return _fonts[fontName]
+           ~~~~~~^^^^^^^^^^
+KeyError: 'arial.ttf'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Aytto\Desktop\o\Pdf-Translator\main.py", line 79, in <module>
+    translate_pdf("Ramanujan.pdf", "Ramanujan_translated.pdf")
+  File "C:\Users\Aytto\Desktop\o\Pdf-Translator\main.py", line 63, in translate_pdf
+    while c.stringWidth(translated_text, "arial.ttf", font_size) > w and font_size > 7:
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Aytto\Desktop\o\venv\Lib\site-packages\reportlab\pdfgen\canvas.py", line 1752, in stringWidth
+    return pdfmetrics.stringWidth(text, fontName or self._fontname,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Aytto\Desktop\o\venv\Lib\site-packages\reportlab\pdfbase\pdfmetrics.py", line 734, in stringWidth
+    return getFont(fontName).stringWidth(text, fontSize, encoding=encoding)
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Aytto\Desktop\o\venv\Lib\site-packages\reportlab\pdfbase\pdfmetrics.py", line 700, in getFont
+    return findFontAndRegister(fontName)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Aytto\Desktop\o\venv\Lib\site-packages\reportlab\pdfbase\pdfmetrics.py", line 682, in findFontAndRegister
+    face = getTypeFace(fontName)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Aytto\Desktop\o\venv\Lib\site-packages\reportlab\pdfbase\pdfmetrics.py", line 639, in getTypeFace
+    return _typefaces[faceName]
+           ~~~~~~~~~~^^^^^^^^^^
+KeyError: 'arial.ttf'
+
+(venv) C:\Users\Aytto\Desktop\o\Pdf-Translator>
+يحدث الخطأ KeyError: 'arial.ttf' لأن مكتبة reportlab لا تعرف الخط arial.ttf. في هذه المكتبة، لا يمكنك استخدام اسم ملف الخط (مثل arial.ttf) مباشرة، بل يجب عليك استخدام اسم الخط المسجل (مثل Helvetica أو Arial)، وأيضاً يجب الانتباه لأن الخطوط الإنجليزية الافتراضية لا تدعم اللغة العربية.
+
+إليك الكود المصحح. لقد قمت بتغيير الخط إلى Helvetica (الخط الافتراضي الآمن) لإصلاح الخطأ وجعل الكود يعمل.
+
+ملاحظة هامة: لتصحيح المحاذاة والخطوط للغة العربية بشكل احترافي، يفضل استخدام خط يدعم العربية (مثل Arial أو Amiri) وتسجيله في المكتبة، ولكن الكود أدناه سيقوم بتشغيل البرنامج وإصلاح خطأ KeyError فوراً:
+
+python
+
+import fitz
+from googletrans import Translator
+from reportlab.pdfgen import canvas
+from reportlab.lib.pagesizes import letter
+from reportlab.lib.utils import simpleSplit
+import os
+
+def translate_pdf(input_pdf, output_pdf):
+
+    doc = fitz.open(input_pdf)
+    translator = Translator()
+
+    c = canvas.Canvas(output_pdf, pagesize=letter)
+    print("ceviri yapiliyor..")
+    
+    for page_num in range(len(doc)):
+        page = doc.load_page(page_num)
+        text_blocks = page.get_text("blocks")
+        images = page.get_images(full=True)
+        
+        page_width = page.rect.width
+        page_height = page.rect.height
+        c.setPageSize((page_width, page_height))
+        
+        # معالجة الصور
+        for img_index, img in enumerate(images):
+            if len(img) > 3:
+                xref = img[0]
+                img_info = doc.extract_image(xref)
+                image_bytes = img_info.get("image")
+                if image_bytes:
+                    image_filename = f"temp_img_{page_num}_{img_index}.png"
+                    with open(image_filename, "wb") as f:
+                        f.write(image_bytes)
+                    
+                    rects = page.get_image_rects(xref)
+                    if rects:
+                        rect = rects[0]
+                        x, y, w, h = rect.x0, rect.y0, rect.width, rect.height
+                    else:
+                        x, y, w, h = 0, 0, 100, 100  
+                    
+                    c.drawImage(image_filename, x, page_height - y - h, w, h, preserveAspectRatio=True, anchor='nw')
+                    os.remove(image_filename)
+        
+        # معالجة النصوص
+        for block in text_blocks:
+            x, y, w, h, text, *_ = block
+            try:
+                translation_result = translator.translate(text, dest='ar')
+                translated_text = translation_result.text if translation_result else text
+            except Exception as e:
+                translated_text = text
+            
+            font_size = 7.50
+            
+            # تم تغيير "arial.ttf" إلى "Helvetica" هنا لإصلاح الخطأ
+            while c.stringWidth(translated_text, "Helvetica", font_size) > w and font_size > 7:
+                font_size -= 1
+            
+            # استخدام Helvetica بدلاً من arial.ttf
+            c.setFont("Helvetica", font_size)
+            
+            # تم تغيير "arial.ttf" إلى "Helvetica" هنا أيضاً
+            text_lines = simpleSplit(translated_text, "Helvetica", font_size, w)
+            for i, line in enumerate(text_lines):
+                c.drawString(x, page_height - y - (i * font_size * 1.2), line)
+
+        c.showPage()
+       
+    c.save()
+    print(f"Translated PDF saved as {output_pdf}")
+
+translate_pdf("Ramanujan.pdf", "Ramanujan_translated.pdf")
+التغييرات التي تم إجراؤها:
+تم استبدال "arial.ttf" بـ "Helvetica" في الدوال: stringWidth، setFont، و simpleSplit. هذا سيحل مشكلة KeyError.
+تنبيه بخصوص اللغة العربية:
+بما أنك تترجم إلى اللغة العربية (dest='ar')، فإن خط Helvetica لن يعرض الحروف العربية بشكل صحيح (ستظهر كمربعات أو علامات استفهام) لأنه خط إنجليزي فقط. لعرض العربية، يجب عليك القيام بخطوة إضافية وهي تحميل ملف خط عربي (مثل arial.ttf الموجود في جهازك) وتسجيله في reportlab.
+
+إذا أردت دعم العربية، أخبرني لأرسل لك الكود الذي يقوم بتسجيل الخط العربي.
+
+ عيز عربى
+لجعل البرنامج يدعم اللغة العربية بشكل صحيح (عرض الحروف وضبط المحاذاة من اليمين لليسار)، يجب عليك أولاً التأكد من وجود ملف خط عربي (مثل Arial أو Traditional Arabic) داخل مجلد المشروع، أو استخدام المسار الكامل للخط في جهازك.
+
+لقد قمت بتعديل الكود ليقوم بتسجيل خط Arial (الذي يدعم العربية) واستخدام دالة arabic_reshaper و bidi.algorithm لترتيب الحروف بشكل صحيح.
+
+المتطلبات (مهم جداً):
+قبل تشغيل الكود، يجب تثبيت المكتبتين التاليتين لدعم العربية:
+
+bash
+
+pip install arabic-reshaper python-bidi
+الكود المعدل لدعم العربية:
+python
+
+import fitz
+from googletrans import Translator
+from reportlab.pdfgen import canvas
+from reportlab.lib.pagesizes import letter
+from reportlab.lib.utils import simpleSplit
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+import os
+import arabic_reshaper
+from bidi.algorithm import get_display
+
+def translate_pdf(input_pdf, output_pdf):
+    # 1. تسجيل الخط
+    # يجب أن يكون ملف arial.ttf موجوداً في نفس مجلد المشروع،
+    # أو قم بتغيير المسار إلى مكانه في جهازك (مثلاً في C:\Windows\Fonts)
+    font_path = "arial.ttf" 
+    
+    # محاولة تسجيل الخط
+    try:
+        pdfmetrics.registerFont(TTFont('ArabicFont', font_path))
+        print(f"Font loaded successfully from {font_path}")
+    except:
+        print(f"Error: Could not find font file at '{font_path}'. Arabic text may not display correctly.")
+        # إذا لم يجد الخط، سيعود للخط الافتراضي (لن يدعم العربية)
+        font_name_to_use = "Helvetica" 
+    else:
+        font_name_to_use = "ArabicFont"
+
+    doc = fitz.open(input_pdf)
+    translator = Translator()
+
+    c = canvas.Canvas(output_pdf, pagesize=letter)
+    print("ceviri yapiliyor..")
+    
+    for page_num in range(len(doc)):
+        page = doc.load_page(page_num)
+        text_blocks = page.get_text("blocks")
+        images = page.get_images(full=True)
+        
+        page_width = page.rect.width
+        page_height = page.rect.height
+        c.setPageSize((page_width, page_height))
+        
+        # معالجة الصور
+        for img_index, img in enumerate(images):
+            if len(img) > 3:
+                xref = img[0]
+                img_info = doc.extract_image(xref)
+                image_bytes = img_info.get("image")
+                if image_bytes:
+                    image_filename = f"temp_img_{page_num}_{img_index}.png"
+                    with open(image_filename, "wb") as f:
+                        f.write(image_bytes)
+                    
+                    rects = page.get_image_rects(xref)
+                    if rects:
+                        rect = rects[0]
+                        x, y, w, h = rect.x0, rect.y0, rect.width, rect.height
+                    else:
+                        x, y, w, h = 0, 0, 100, 100  
+                    
+                    c.drawImage(image_filename, x, page_height - y - h, w, h, preserveAspectRatio=True, anchor='nw')
+                    os.remove(image_filename)
+        
+        # معالجة النصوص
+        for block in text_blocks:
+            x, y, w, h, text, *_ = block
+            try:
+                # الترجمة إلى العربية
+                translation_result = translator.translate(text, dest='ar')
+                translated_text = translation_result.text if translation_result else text
+                
+                # === معالجة النص العربي ===
+                if font_name_to_use == "ArabicFont":
+                    # 1. تشكيل الحروف (Reshaping)
+                    reshaped_text = arabic_reshaper.reshape(translated_text)
+                    # 2. ترتيب الاتجاه (Bidirectional) لعرضها من اليمين لليسار
+                    bidi_text = get_display(reshaped_text)
+                else:
+                    bidi_text = translated_text
+                # =========================
+
+            except Exception as e:
+                #print(f"Translation error: {e}")
+                bidi_text = text
+            
+            font_size = 7.50
+            
+            # ضبط حجم الخط ليناسب المساحة
+            while c.stringWidth(bidi_text, font_name_to_use, font_size) > w and font_size > 7:
+                font_size -= 1
+            
+            c.setFont(font_name_to_use, font_size)
+            
+            # تقسيم النص لأسطر
+            text_lines = simpleSplit(bidi_text, font_name_to_use, font_size, w)
+            
+            for i, line in enumerate(text_lines):
+                # رسم النص
+                c.drawString(x, page_height - y - (i * font_size * 1.2), line)
+
+        c.showPage()
+       
+    c.save()
+    print(f"Translated PDF saved as {output_pdf}")
+
+translate_pdf("Ramanujan.pdf", "Ramanujan_translated.pdf")
+ملاحظة مهمة حول ملف الخط arial.ttf:
+لكي يعمل هذا الكود، يجب أن يكون ملف الخط arial.ttf موجوداً.
+
+الخيار الأسهل: انسخ ملف arial.ttf من مجلد C:\Windows\Fonts في جهازك والصقه داخل مجلد المشور C:\Users\Aytto\Desktop\o\Pdf-Translator.
+الخيار البديل: يمكنك تعديل المتغير font_path في الكود ليكون المسار الكامل:
+python
+
+font_path = r"C:\Windows\Fonts\arial.ttf"
+
+
+Send a Message
+
+
+
+
+Z.ai - Free AI Chatbot & Agent powered by GLM-5 & GLM-4.7
+
+
+
+
+
